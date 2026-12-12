@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Simulation & FPGA build artifacts
+build/
+impl/
+*.vvp
+*.vcd
+*.fst
+*.fs
+*.json.tmp
+*.pnr
+*.rpt
+obj_dir/
+
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# Unrelated local files
+AI Ajan*
