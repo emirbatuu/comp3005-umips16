@@ -1,6 +1,7 @@
 # Contributors
 
 This project is developed collaboratively for **COMP 3005 — Computer Organization** (μMIPS-16/8 · Track C + Extension #4).
+Repository: https://github.com/emirbatuu/comp3005-umips16
 
 | Name | GitHub | Email |
 | :--- | :--- | :--- |
