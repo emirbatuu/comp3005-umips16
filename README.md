@@ -9,9 +9,9 @@
 - **Board ID:** `TBD` *(update upon board checkout)*
 
 ### Team Members
-1. **Samet Elma** — GitHub: `@EEKGG` (https://github.com/EEKGG) | Email: `TBD`
-2. **Mehmet Emir Batu Bulut** — GitHub: `@emirbatuu` (https://github.com/emirbatuu) | Email: `mehmetemirbatubulut@gmail.com`
-3. **Fatih Koç** — GitHub: `@fatuhh` (https://github.com/fatuhh) | Email: `TBD`
+1. **Mehmet Emir Batu Bulut** — GitHub: `@emirbatuu` (https://github.com/emirbatuu) | Email: `mehmetemirbatubulut@gmail.com`
+2. **Samet Elma** — GitHub: `@EEKGG` (https://github.com/EEKGG) | Email: `s.elma2004@hotmail.com`
+3. **Fatih Koç** — GitHub: `@fatuhh` (https://github.com/fatuhh) | Email: `fatuhk19@gmail.com`
 
 ## Repository Layout (Appendix C)
 ```text
