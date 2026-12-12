@@ -2,9 +2,8 @@
 
 ## Team & Project Info
 - **Course:** COMP 3005 — Computer Organization
-- **Track:** Track C — Real Program (`<= 2 KiB` assembly on Tang Nano 9K & Workbench)
-- **Extension:** `#4` — Saturating Add/Sub with Sticky Bit (`SADD` / `SSUB`, R-format)
-- **Extra Experiment (3-person team):** Register file built twice in RTL (Flip-Flops vs. Inferred BSRAM) with LUT4, DFF, BSRAM, fmax, and CPI comparison
+- **Track:** Track C
+- **Extension:** `#4` — Saturating add/sub with sticky bit
 - **Board:** Sipeed Tang Nano 9K (Gowin GW1NR-9)
 - **Board ID:** `TBD` *(update upon board checkout)*
 
